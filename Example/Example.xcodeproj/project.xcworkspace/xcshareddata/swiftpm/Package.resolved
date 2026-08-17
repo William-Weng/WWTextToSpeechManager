@@ -1,0 +1,15 @@
+{
+  "originHash" : "1b99464221bb1dd7e14dc77c8c521001f5aed83ba00d162f559ab6fca45e0879",
+  "pins" : [
+    {
+      "identity" : "wwtexttospeechmanager",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/William-Weng/WWTextToSpeechManager",
+      "state" : {
+        "revision" : "512e0f877f91bc8dbb35c00039936be5c14103f4",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -46,6 +46,12 @@ File → Add Packages → https://github.com/William-Weng/WWTextToSpeechManager.
 | `progress` | `SpeechProgress` | 介於 `0.0` 到 `1.0` 的預估進度。 |
 | `fullText` | `SpeechProgress` | 完整的語音文字內容。 |
 
+## 💡 公開API
+
+| 屬性 | 類型 | 說明 |
+| --- | --- | --- |
+| `init(rate:pitchMultiplier:volume:usesCallback:)` | `WWTextToSpeechManager` | 建立文字轉語音管理器。 |
+
 ## 🏗️ 公開回呼
 
 | 屬性 | 說明 |

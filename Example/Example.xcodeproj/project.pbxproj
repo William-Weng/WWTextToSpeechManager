@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		81B5E04A3033033900A09A1B /* WWTextToSpeechManager in Frameworks */ = {isa = PBXBuildFile; productRef = 81B5E0493033033900A09A1B /* WWTextToSpeechManager */; };
 		81B5E0613033078700A09A1B /* WWTextToSpeechManager in Frameworks */ = {isa = PBXBuildFile; productRef = 81B5E0603033078700A09A1B /* WWTextToSpeechManager */; };
+		81B5E064303308BA00A09A1B /* WWTextToSpeechManager in Frameworks */ = {isa = PBXBuildFile; productRef = 81B5E063303308BA00A09A1B /* WWTextToSpeechManager */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -41,6 +42,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				81B5E064303308BA00A09A1B /* WWTextToSpeechManager in Frameworks */,
 				81B5E0613033078700A09A1B /* WWTextToSpeechManager in Frameworks */,
 				81B5E04A3033033900A09A1B /* WWTextToSpeechManager in Frameworks */,
 			);
@@ -87,6 +89,7 @@
 			packageProductDependencies = (
 				81B5E0493033033900A09A1B /* WWTextToSpeechManager */,
 				81B5E0603033078700A09A1B /* WWTextToSpeechManager */,
+				81B5E063303308BA00A09A1B /* WWTextToSpeechManager */,
 			);
 			productName = Example;
 			productReference = 817EE1FE2EB1FA050036B57C /* Example.app */;
@@ -117,7 +120,7 @@
 			mainGroup = 817EE1F52EB1FA050036B57C;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				81B5E05F3033078700A09A1B /* XCLocalSwiftPackageReference "../../@WWTextToSpeechManager" */,
+				81B5E062303308BA00A09A1B /* XCRemoteSwiftPackageReference "WWTextToSpeechManager" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 817EE1FF2EB1FA050036B57C /* Products */;
@@ -362,12 +365,16 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		81B5E05F3033078700A09A1B /* XCLocalSwiftPackageReference "../../@WWTextToSpeechManager" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = "../../@WWTextToSpeechManager";
+/* Begin XCRemoteSwiftPackageReference section */
+		81B5E062303308BA00A09A1B /* XCRemoteSwiftPackageReference "WWTextToSpeechManager" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/William-Weng/WWTextToSpeechManager";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 1.0.0;
+			};
 		};
-/* End XCLocalSwiftPackageReference section */
+/* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		81B5E0493033033900A09A1B /* WWTextToSpeechManager */ = {
@@ -376,6 +383,11 @@
 		};
 		81B5E0603033078700A09A1B /* WWTextToSpeechManager */ = {
 			isa = XCSwiftPackageProductDependency;
+			productName = WWTextToSpeechManager;
+		};
+		81B5E063303308BA00A09A1B /* WWTextToSpeechManager */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81B5E062303308BA00A09A1B /* XCRemoteSwiftPackageReference "WWTextToSpeechManager" */;
 			productName = WWTextToSpeechManager;
 		};
 /* End XCSwiftPackageProductDependency section */

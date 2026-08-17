@@ -46,6 +46,12 @@ File → Add Packages → https://github.com/William-Weng/WWTextToSpeechManager.
 | `progress` | `SpeechProgress` | Estimated progress value between `0.0` and `1.0`. |
 | `fullText` | `SpeechProgress` | The full text content of the speech. |
 
+## 💡 Public APIs
+
+| API | Type | Description |
+| --- | --- | --- |
+| `init(rate:pitchMultiplier:volume:usesCallback:)` | `WWTextToSpeechManager` | Initializes the text-to-speech manager. |
+
 ## 🏗️ Public Callbacks
 
 | Callback | Description |
